@@ -1,11 +1,5 @@
 # Lab 7 — CLI dojo
-
-Pair: Inzhu + Diana O                 Driver first half: Inzhu
-Machine: Windows VM - Virtual Box
-Date: 05.12 - 06.12.26
-Started: 09:39 AM
-
-## What I did
+Pair: Diana O + Inzhu · Started: 09:39 AM · Finished: 10:28 AM
 
 | # | Challenge | Command | Time |
 |---|-----------|---------|------|
